@@ -11,7 +11,7 @@ const containerStyle = {
 
 const gridStyle = {
   display: "grid",
-  gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+  gridTemplateColumns: "repeat(auto-fit, minmax(400px, 1fr))",
   gap: "16px",
   marginTop: "24px",
 };
